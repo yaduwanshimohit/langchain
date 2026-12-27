@@ -1,0 +1,18 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+lc/
+.venv/
+venv/
+env/
+
+# Jupyter and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/

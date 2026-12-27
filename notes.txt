@@ -1,0 +1,2 @@
+LangChain is an open-source framework.
+It is used to build applications powered by large language models.
